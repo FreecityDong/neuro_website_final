@@ -6,7 +6,7 @@ import ProductContent from './ProductContent';
 import ScrollReveal from './ScrollReveal';
 import React, {useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {BrowserRouter,Routes,Route,Link,NavLink,useLocation,useSearchParams} from 'react-router-dom';
+import {BrowserRouter,Routes,Route,Link,NavLink,useLocation as useRouterLocation,useSearchParams} from 'react-router-dom';
 import {ArrowUpRight,ArrowRight,ArrowLeft,Play,Pause,Check,Plus,Minus,List,X,Waveform,BookOpen,Target,Leaf,Crosshair,Laptop,ShieldCheck,Bluetooth,SlidersHorizontal,UserCircle,DownloadSimple} from '@phosphor-icons/react';
 import {modules,scenarios,steps,team,faqs} from './content';
 import './styles.css';
@@ -16,6 +16,7 @@ import ProcessLoop from './ProcessLoop';
 import ConnectedProduct from './ConnectedProduct';
 import {MotionConfig} from 'motion/react';
 import {MagneticButton,ProductExplorer,BreathingControl} from './interactions';
+function useLocation(){const location=useRouterLocation();return {...location,pathname:location.pathname.replace(/\/+$/, '')||'/'};}
 const icons={baseline:Waveform,focus:Crosshair,book:BookOpen,target:Target,leaf:Leaf,work:Laptop};
 const Icon=({name,...props})=>{const I=icons[name]||Waveform;return <I {...props}/>};
 const titles={'/':'NeuroX: See Your State. Stay in Control.','/product':'The NeuroX Product','/scenarios':'Study, Work, Training & Recovery with NeuroX','/how-it-works':'How NeuroX Works','/about':'About the NeuroX Team','/experience':'NeuroX Early Access','/privacy':'Privacy & Data at NeuroX'};
