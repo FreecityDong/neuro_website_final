@@ -1,0 +1,56 @@
+{
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/product",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/scenarios",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/how-it-works",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/experience",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/images/muse-product.webp",
+      "status": 200,
+      "content_type": "image/webp"
+    },
+    {
+      "path": "/images/muse-study.webp",
+      "status": 200,
+      "content_type": "image/webp"
+    }
+  ],
+  "missing_content_images": [],
+  "desktop_visual": [
+    "Home",
+    "Product",
+    "Product explorer module selection"
+  ],
+  "mobile_visual": "Not completed: browser window changed during QA"
+}

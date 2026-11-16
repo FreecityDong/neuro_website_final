@@ -1,0 +1,12 @@
+{
+  "main.jsx": {
+    "jsx_visible_text_equal": true
+  },
+  "content.js": {
+    "jsx_visible_text_equal": true,
+    "all_content_equal_except_image": true
+  },
+  "interactions.jsx": {
+    "jsx_visible_text_equal": true
+  }
+}

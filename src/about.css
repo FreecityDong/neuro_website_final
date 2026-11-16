@@ -1,0 +1,23 @@
+.about-content{color:#f4f0f7}.about-content section{padding-block:105px}.about-content h2{font-family:'Outfit',sans-serif;font-size:clamp(38px,4.3vw,62px);font-weight:400;line-height:1.12;letter-spacing:-.035em;margin:0 0 28px}.about-content h3{font-family:'Outfit',sans-serif;font-size:24px;font-weight:400;line-height:1.3;letter-spacing:-.02em}.about-content p{font-size:17px;line-height:1.75;color:#bbb3c6}.ab-eyebrow{display:block;font-size:11px;letter-spacing:.15em;color:#bca9d2;margin-bottom:25px}.ab-story-heading{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}.ab-story-copy p+p{margin-top:24px}.ab-group{margin-top:60px}.ab-group img{display:block;width:100%;height:auto;border-radius:20px;transition:transform .6s ease}.ab-group:hover img{transform:translateY(-4px)}.ab-light{background:#c7bed2;background-image:linear-gradient(#17151d,#c7bed2 24px,#c7bed2 calc(100% - 24px),#17151d);color:#302737}.ab-light p{color:#53465f}.ab-light .ab-eyebrow{color:#655175}.ab-approach{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}.ab-lead{max-width:48ch}.ab-principles{display:grid;gap:36px}.ab-principles article{display:grid;grid-template-columns:26px 1fr;gap:18px}.ab-principles svg{width:26px;height:26px;color:#655175;margin-top:2px}.ab-principles h3{margin-bottom:12px;color:#302737}.ab-principles p{font-size:16px;max-width:45ch}.ab-members{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin-top:55px}.ab-portrait{aspect-ratio:3/4;overflow:hidden;border-radius:16px}.ab-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transition:transform .6s ease}.ab-member:hover img{transform:scale(1.025)}.ab-role{display:block;margin:24px 0 10px;font-size:11px;letter-spacing:.12em;color:#bca9d2}.ab-member h3{font-size:23px;margin-bottom:13px}.ab-member p{font-size:15px;line-height:1.7}.about-content .ab-closing{background-image:linear-gradient(#17151d,#c7bed2 24px)}.ab-closing-layout{display:grid;grid-template-columns:1fr auto;gap:70px;align-items:center}.ab-closing h2{font-size:42px;margin-bottom:20px}.ab-links{display:flex;flex-wrap:wrap;gap:16px}.ab-links .section-page-link{color:#463052;border-color:#62477670;background:transparent}.ab-links .section-page-link:hover{background:#ffffff25}
+@media(max-width:1100px){.ab-members{grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 26px}.ab-member{grid-column:span 2}.ab-member:nth-child(4){grid-column:2/span 2}.ab-closing-layout{grid-template-columns:1fr}.ab-story-heading,.ab-approach{gap:50px}}
+@media(max-width:800px){.about-content section{padding-block:72px}.ab-story-heading,.ab-approach{grid-template-columns:1fr;gap:32px}.ab-group{margin-top:38px}.ab-group img{border-radius:14px}.ab-members{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}.ab-member,.ab-member:nth-child(4){grid-column:auto}.ab-member h3{font-size:22px}.ab-member p{font-size:14px}.ab-principles{gap:30px}.ab-principles h3{font-size:22px}.ab-closing-layout{gap:30px}.ab-closing h2{font-size:36px}.ab-links{gap:14px}.ab-role{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.ab-group img,.ab-portrait img{transition:none}.ab-group:hover img,.ab-member:hover img{transform:none}}
+
+.ab-banner-title{display:block;font-size:clamp(36px,4.4vw,64px);line-height:1.12;letter-spacing:-.035em}
+.ab-banner-title>span{display:block;white-space:nowrap}
+@media(max-width:800px){.ab-banner-title{font-size:clamp(28px,8.2vw,60px)}}
+
+.ab-story-surface>.ab-approach{margin-top:110px}
+.ab-story-surface .ab-story h2{color:#302737}
+.ab-team>.ab-closing{margin-top:100px;padding-top:35px;background:none}
+.ab-team .ab-links .section-page-link{color:#ded3ed;border-color:#b6a1cd80;background:transparent}
+.ab-team .ab-links .section-page-link:hover{background:#c4b2df16}
+@media(max-width:800px){.ab-story-surface>.ab-approach{margin-top:72px}.ab-team>.ab-closing{margin-top:65px;padding-top:15px}}
+
+.ab-story-surface .ab-story h2,.ab-story-surface .ab-principles h3{color:#f4f0f7}
+.ab-story-surface .ab-principles svg{color:#bca9d2}
+.ab-team-surface{background-image:linear-gradient(#17151d,#c7bed2 24px)}
+.ab-team-surface .ab-role{color:#655175}
+.ab-team-surface .ab-member h3{color:#302737}
+.ab-team-surface .ab-links .section-page-link{color:#463052;border-color:#62477670}
+.ab-team-surface .ab-links .section-page-link:hover{background:#ffffff25}

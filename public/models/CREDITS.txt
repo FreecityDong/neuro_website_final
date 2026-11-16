@@ -1,0 +1,25 @@
+NeuroX decorative 3D particle brain — geometry attribution
+
+BodyParts3D, © The Database Center for Life Science licensed under
+CC Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Official database license:
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+License update history (2025-02-27):
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/update.html
+Verified on 2026-11-16. The official database license now specifies
+CC BY 4.0 International. Historical OBJ file headers retain the earlier
+license notice; this attribution follows the database owner's updated grant.
+
+Source OBJ files: BodyParts3D compatibility version 4.0, retrieved via
+https://github.com/ssrpw2/brain-atlas/tree/main/brain_obj
+on 2026-11-16.
+
+Changes: selected cortical structures, cerebellum and brainstem; combined,
+centered, uniformly scaled and surface-sampled into 42,000 particles.
+The adapted geometry in brain-particles.bin is provided under CC BY 4.0.
+Each particle stores six little-endian float32 values: x,y,z,nx,ny,nz.
+The rendering and interaction code is separate from the licensed geometry.
+Decorative visualization; does not display user EEG or measured activity.
+No endorsement by the source organization is implied.
