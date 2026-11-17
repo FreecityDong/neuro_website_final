@@ -41,3 +41,12 @@ Thumbs.db
 
 # Local iteration backups
 docs/backups/
+
+# Local Markdown working documents
+*.md
+!README.md
+!LICENSE.md
+!NOTICE.md
+!COPYING.md
+!CREDITS.md
+!THIRD_PARTY_NOTICES.md

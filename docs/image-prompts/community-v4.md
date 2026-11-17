@@ -1,5 +1,0 @@
-# Community colorway edit
-
-Built-in imagegen. Asset: public/images/roadmap-community-v4.webp.
-
-Edit target image 1: three adults conversing at lavender table. Reference image 2: NeuroX headband design. Preserve exact people, natural faces, expressions, hand gestures, clothing, table, camera composition and photorealistic editorial lighting in image 1. Add a realistically worn slim uniformly wide woven NeuroX sports headband to EACH of the three people, positioned horizontally around forehead above eyebrows and above ears, physically fitting the head and hair. Left woman: muted lavender textile headband. Center man: charcoal black textile headband. Right woman: muted sage green textile headband. Each has ONE tiny flush matching-color rounded electronics enclosure at the temple/side above ear, understated and NOT protruding. Match narrow form from reference 2. Gold inner contacts should be hidden against skin, not on outer face. All three bands clearly visible, no logos, no text, no other changes. Maintain real photographic textures, not cartoon.

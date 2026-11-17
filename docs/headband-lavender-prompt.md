@@ -1,6 +1,0 @@
-# Light-section headband
-
-Tool: built-in image_gen. Reference: public/images/muse-product.webp.
-Output: public/images/headband-lavender.webp.
-
-Use case: lighting-weather / product-mockup. Edit the referenced NeuroX headband image for a premium light lavender website section. Preserve the product design and viewpoint very closely: a flat oval black textile sports EEG headband, uniform band width, exactly five gold rounded electrode pads on the inside back, ONE small flush matte-black enclosed module outside front right, same silhouette and proportions. Change only background and lighting: seamless very pale gray lavender #eeeaf3 studio sweep, soft diffuse daylight-style studio illumination revealing the black woven fabric clearly, restrained lavender edge reflection, gentle light contact shadow beneath the band fading naturally into background. All four image edges should be uniform #eeeaf3 with no vignette, no dark rectangle, no pedestal, no frame. Center entire headband with at least 12 percent empty margin on all sides, landscape 3:2. Sophisticated product concept render matching the existing product, not a new industrial design. No text or logos. Avoid dramatic dark lighting, cables, thick modules, extra electrodes, changing geometry.
