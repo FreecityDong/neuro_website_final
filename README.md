@@ -51,7 +51,7 @@ Open the preview at `/neuro_website_final/`. Static route entry files support di
 - Model preparation: `scripts/sample-brain.py`; model source files in `docs/brain-source/`.
 - Build route generation: `scripts/static-pages.mjs`.
 
-The app interface images are previews. Team portraits currently share the user-selected placeholder photo; the export report also uses a temporary report screenshot. The enquiry form downloads a local draft and does not submit it to a server.
+The app interface images are previews. Team portraits use the five supplied individual photos, optimized as WebP; the export report uses a temporary report screenshot. The enquiry form downloads a local draft and does not submit it to a server.
 
 ## GitHub repository
 

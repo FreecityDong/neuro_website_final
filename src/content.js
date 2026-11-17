@@ -17,11 +17,11 @@ export const steps=[
  {title:'Save & reflect',short:'Review',text:'End and save the task. Review trends, usable data, and events together. Start a separate recovery session whenever you choose.'}
 ];
 export const team=[
- {name:'Yutong Cai',role:'CEO',bio:'Leads product direction and competition strategy, drawing on experience in physics research, engineering projects, and entrepreneurship competitions.'},
- {name:'Zaixi Yu',role:'CTO',bio:'Leads hardware-software integration and algorithm development, connecting signal collection with the app experience.'},
- {name:'Zelin Cheng',role:'CPO',bio:'Turns user needs and scientific evidence into practical product requirements.'},
- {name:'Ziheng Yuan',role:'CFO',bio:'Manages budgeting and financial planning to support each stage of development.'},
- {name:'Zining Luo',role:'CMO',bio:'Leads market research and user validation, bringing feedback into product decisions.'}
+ {name:'Yutong Cai',image:'team-yutong-cai.webp',role:'CEO',bio:'Leads product direction and competition strategy, drawing on experience in physics research, engineering projects, and entrepreneurship competitions.'},
+ {name:'Zaixi Yu',image:'team-zaixi-yu.webp',role:'CTO',bio:'Leads hardware-software integration and algorithm development, connecting signal collection with the app experience.'},
+ {name:'Zelin Cheng',image:'team-zelin-cheng.webp',role:'CPO',bio:'Turns user needs and scientific evidence into practical product requirements.'},
+ {name:'Ziheng Yuan',image:'team-ziheng-yuan.webp',role:'CFO',bio:'Manages budgeting and financial planning to support each stage of development.'},
+ {name:'Zining Luo',image:'team-zining-luo.webp',role:'CMO',bio:'Leads market research and user validation, bringing feedback into product decisions.'}
 ];
 export const faqs=[
  ['What can I try at this stage?','NeuroX is a prototype built around a commercial two-channel EEG headband and an iPhone app. Its software includes personal baselines, learning monitoring, competitive training, focus exercises, and active recovery. Participation arrangements will be discussed when enquiries open.'],
