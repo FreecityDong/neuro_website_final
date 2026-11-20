@@ -20,14 +20,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Build for repository subpath
+      - name: Build for custom domain
         run: npm run build
         env:
-          PAGES_BASE_PATH: /${{ github.event.repository.name }}/
+          PAGES_BASE_PATH: /
       - name: Check generated assets and routes
         run: npm run check:build
         env:
-          PAGES_BASE_PATH: /${{ github.event.repository.name }}/
+          PAGES_BASE_PATH: /
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request'
         with:
