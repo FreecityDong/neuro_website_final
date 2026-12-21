@@ -13,7 +13,6 @@ npm run dev
 
 Development URL: http://127.0.0.1:5181/
 
-This working copy currently uses a local `node_modules` symlink. It is excluded from Git; `npm ci` installs dependencies on a fresh checkout.
 
 ## Production build
 
@@ -26,21 +25,21 @@ The build creates `dist/` with direct-entry pages for Product, Use Cases, How It
 
 ## GitHub Pages deployment
 
-Live URL: https://freecitydong.github.io/neuro_website_final/
+Live site: https://neurox.cc/. Add an HTTPS video link in `demo.js` and rebuild to switch the interactive preview to the video. Double click Preview.command to open the local build.
 
 The `Build and deploy Pages` GitHub Actions workflow runs `npm ci`, builds, and verifies route/asset paths. Pull requests run checks only. Pushes to `main` and manual runs deploy the build to GitHub Pages through the `github-pages` environment.
 
-`PAGES_BASE_PATH` sets Vite asset paths and the React Router basename. The workflow derives it from the repository name. Local development defaults to `/`.
+`PAGES_BASE_PATH` sets Vite asset paths and the React Router basename. The custom domain uses the root path. Local development defaults to `/`.
 
 To reproduce the Pages build locally:
 
 ```sh
-PAGES_BASE_PATH=/neuro_website_final/ npm run build
-PAGES_BASE_PATH=/neuro_website_final/ npm run check:build
-PAGES_BASE_PATH=/neuro_website_final/ npm run preview
+PAGES_BASE_PATH=/ npm run build
+PAGES_BASE_PATH=/ npm run check:build
+PAGES_BASE_PATH=/ npm run preview
 ```
 
-Open the preview at `/neuro_website_final/`. Static route entry files support direct navigation and refresh; `404.html` renders the application for unknown routes.
+Open the preview at `/`. Static route entry files support direct navigation and refresh; `404.html` renders the application for unknown routes.
 
 ## Local resources
 

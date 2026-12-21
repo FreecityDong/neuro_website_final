@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1 --port 5181 --strictPort",
-    "build": "vite build && node scripts/static-pages.mjs",
-    "preview": "vite preview --host 127.0.0.1",
+    "dev": "node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5181 --strictPort",
+    "build": "node node_modules/vite/bin/vite.js build && node scripts/static-pages.mjs",
+    "preview": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1",
     "check:build": "node scripts/check-build.mjs"
   },
   "dependencies": {
