@@ -32,7 +32,7 @@ function Closing(){return <section className="closing container"><div className=
 function ProductImage({className='',caption=true}){return <figure className={`product-image ${className}`}><img src={asset("/images/headband-concept-discreet-side.webp")} alt="Concept of a narrow black sports headband with a small matte-black EEG enclosure clipped to the outside" fetchPriority={className.includes('hero')?'high':undefined}/>{caption?<figcaption>Product concept illustration. Final design may change.</figcaption>:null}</figure>}
 const pageBanners={
  '/':{image:'muse-product.webp',position:'center',caption:''},
- '/product':{image:'muse-product.webp',position:'72% 54%',light:false,caption:''},
+ '/product':{image:'demo-prototype.webp',position:'72% 54%',light:false,caption:''},
  '/scenarios':{image:'use-cases-banner-v2.webp',position:'72% 38%',caption:''},
  '/how-it-works':{image:'mendi-how.webp',position:'66% 54%',caption:''},
  '/about':{image:'mendi-about.webp',position:'68% 55%',caption:''},
@@ -64,11 +64,11 @@ function StudioHero(){
  {demoUrl?<a href={demoUrl} target="_blank" rel="noreferrer"><Play weight="fill"/> Watch demo</a>:<button onClick={()=>{setPreview(true);dialog.current.showModal()}}><Play weight="fill"/> Try demo</button>}</div>
  </div>
  <div className="stage" onKeyDown={e=>{if(e.key==='Escape')setPoint(null)}}>
- <img src={asset('/images/headband-cutout.webp')} alt="NeuroX headband concept with inner electrodes and a Bluetooth module" fetchPriority="high"/>
+ <img src={asset('/images/demo-prototype.webp')} alt="Prototype photographed with five gold contacts and its white NeuroX module" fetchPriority="high"/>
  {features.map(([title],i)=><button key={title} className={'pin pin'+i} aria-label={title} aria-expanded={point===i} onClick={()=>setPoint(point===i?null:i)}>{point===i?<Minus/>:<Plus/>}</button>)}
  {point!==null&&<div className="annotation" key={point} role="status"><strong>{features[point][0]}</strong>{features[point][1]}<button aria-label="Close detail" onClick={()=>setPoint(null)}><X/></button></div>}
  </div></div>
- <div className="studio-foot micro"><a href="#everyday-scenarios"><ArrowDown/> Scroll to explore</a><span>Fig. 01 &nbsp; / &nbsp; Product concept</span></div>
+ <div className="studio-foot micro"><a href="#everyday-scenarios"><ArrowDown/> Scroll to explore</a><span>Fig. 01 &nbsp; / &nbsp; Prototype photo</span></div>
  <dialog ref={dialog} aria-label="Interactive session preview" onClose={()=>setPreview(false)} onClick={e=>{if(e.target===dialog.current)dialog.current.close()}}>
  <div className="preview"><button aria-label="Close demo" onClick={()=>dialog.current.close()}><X/></button>{preview&&<FlowDemo/>}</div>
  </dialog></section>

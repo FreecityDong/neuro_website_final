@@ -76,3 +76,18 @@ body:has(.nav-links.is-open){overflow:hidden}
 .faq :is(h2,summary){color:white}
 .faq p{color:#ccc4dd}
 .home-scenarios{overflow-x:clip}.faq{background:#171421;padding:64px 5%;width:100%;max-width:none}.faq details p{color:#ded9ed}
+.stage img{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 18px 22px #05031399)}
+.pin0{left:62%;top:59%}.pin1{left:38%;top:45%}.pin2{left:26%;top:25%}
+.connected-headband>img[src*="demo-contacts"]{border-radius:24px}
+.hardware-shot{margin:0;text-align:center;color:#4b405d}
+.hardware-shot img{width:100%;aspect-ratio:1.65;object-fit:contain;border-radius:24px}
+.hardware-shot img[src*="circuit"]{background:#211d33;padding:5%}
+.hardware-shot img[src*="contacts"]{object-fit:cover}
+.hardware-shot figcaption{font-size:14px;margin:16px 0}
+.pc-hardware-render .color-switch{display:block;margin:16px auto 0;padding:12px 20px;border:1px solid #665281;border-radius:32px;color:#413454}
+.pc-hardware-render .color-switch:hover{background:#e6dfff}
+@media(prefers-reduced-motion:no-preference){.hardware-shot{animation:arrive .5s var(--move)}}
+.pc-hardware-layout{scroll-margin-top:96px}
+.pc-hardware-render .hardware-shot figcaption{color:#40334f;opacity:1}
+.pc-hardware-render .color-switch{background:#f7f4ff}
+.page-banner img.banner-image[src*="demo-prototype"]{width:58%;right:0;object-fit:contain;mask-image:none;filter:drop-shadow(0 0 48px #9483ff66)}@media(max-width:800px){.page-banner img.banner-image[src*="demo-prototype"]{width:100%;left:0}}

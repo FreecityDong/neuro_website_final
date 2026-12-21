@@ -15,6 +15,17 @@ try{
    await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode()}))});
    console.log(width,route,await page.evaluate(()=>document.documentElement.scrollWidth));
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   if(route==='product'){
+    const tabs=page.locator('.pc-hardware-tabs button');
+    for(const [i,view] of ['prototype','contacts','circuit'].entries()){
+     await tabs.nth(i).click();
+     await page.waitForSelector('.hardware-shot img[src*="demo-'+view+'"]');
+    }
+    await page.click('.color-switch');
+    await page.waitForSelector('.headband-config');
+    await page.click('.color-switch');
+    await page.waitForSelector('.hardware-shot');
+   }
    if(route==='experience'){
     await page.click('.segmented button:last-child');
     await page.fill('[name=Name]','Test');
