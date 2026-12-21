@@ -1,9 +1,9 @@
 export const modules = [
- {name:'Personal Baselines',short:'Your own starting point.',text:'Create, save, and select a personal reference for compatible sessions.',image:'app-baseline.webp',icon:'baseline'},
- {name:'Focus Training',short:'Make room for practice.',text:'Explore four interactive exercises that pair task-performance records with EEG observations.',image:'app-training.webp',icon:'focus'},
- {name:'Learning Monitoring',short:'Stay aware as you work.',text:'Follow sustained study or focused work, with trends, reminders, and adjustment records in one session.',image:'app-learning.webp',icon:'book'},
- {name:'Competitive Training',short:'Respect the rhythm.',text:'Use stage-based workflows for esports, Go, and archery, with comparisons in appropriate stages.',image:'app-competition.webp',icon:'target'},
- {name:'Active Recovery',short:'A little space to reset.',text:'Explore breathing, attention-focusing, and relaxation through demonstrations and guided or independent practice.',image:'app-recovery.webp',icon:'leaf'},
+ {name:'Personal Baselines',short:'Your own starting point.',text:'Create, save, and select a personal reference for compatible sessions.',image:'app-en-baseline.webp',icon:'baseline'},
+ {name:'Focus Training',short:'Make room for practice.',text:'Explore four interactive exercises that pair task-performance records with EEG observations.',image:'app-en-menu.webp',entry:'training',icon:'focus'},
+ {name:'Learning Monitoring',short:'Stay aware as you work.',text:'Follow sustained study or focused work, with trends, reminders, and adjustment records in one session.',image:'app-en-learning.webp',icon:'book'},
+ {name:'Competitive Training',short:'Respect the rhythm.',text:'Use stage-based workflows for esports, Go, and archery, with comparisons in appropriate stages.',image:'app-en-competition.webp',icon:'target'},
+ {name:'Active Recovery',short:'A little space to reset.',text:'Explore breathing, attention-focusing, and relaxation through demonstrations and guided or independent practice.',image:'app-en-menu.webp',entry:'recovery',icon:'leaf'},
 ];
 export const scenarios = [
  {id:'study',label:'Study',title:'Your next chapter.\nA little more awareness.',text:'Reading, revision, and problem-solving take sustained effort. Observe changes, record the breaks you choose, and return to the whole session in your review.',detail:'Follow changes during reading, revision, and problem-solving. Review your session alongside reminders and the breaks you chose to take.',image:'muse-study.webp',icon:'book',cta:'Explore study'},

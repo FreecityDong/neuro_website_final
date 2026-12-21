@@ -90,3 +90,9 @@ body:has(.nav-links.is-open){overflow:hidden}
 .pc-hardware-render .hardware-shot figcaption{color:#40334f;opacity:1}
 .pc-hardware-render .color-switch{background:#f7f4ff}
 .page-banner img.banner-image[src*="demo-prototype"]{width:58%;right:0;object-fit:contain;mask-image:none;filter:drop-shadow(0 0 48px #9483ff66)}@media(max-width:800px){.page-banner img.banner-image[src*="demo-prototype"]{width:100%;left:0}}
+.brand .brand-symbol{width:36px;height:36px;border-radius:10px;background:#13132a;flex:none}
+.brand .brand-symbol img{inset:0;width:100%;height:100%;padding:2px}
+@media(max-width:800px){.brand .brand-symbol{width:30px;height:30px}}
+.pc-phone[data-entry]{position:relative}
+[data-entry]::after{content:"";position:absolute;inset:37.5% 51% 39% 7%;border:2px solid #5139ba;border-radius:12px;box-shadow:0 0 0 400px #17112d33;pointer-events:none}
+[data-entry="recovery"]::after{inset:62% 7% 15.5% 51%}

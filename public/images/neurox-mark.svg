@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mint" gradientUnits="userSpaceOnUse" x2="0" y2="60">
+      <stop stop-color="#baffd7"/><stop offset="1" stop-color="#43dbc9"/>
+    </linearGradient>
+    <linearGradient id="iris" gradientUnits="userSpaceOnUse" x2="0" y2="60">
+      <stop stop-color="#e2d6ff"/><stop offset="1" stop-color="#9982ff"/>
+    </linearGradient>
+    <path id="half" d="M30 12C30 3 18 3 16 11Q8 11 8 20C2 22 1 29 4 33C-1 42 10 51 19 45C23 42 23 40 27 42L30 46Z"/>
+    <g id="veins" fill="none" stroke="#13132a" stroke-width="3.6" stroke-linecap="round">
+      <path d="M28 47Q27 33 12 29M23 35Q21 31 12 38M25 37Q28 25 16 20M23 26L22 15"/>
+    </g>
+  </defs>
+  <g fill="url(#mint)">
+    <use href="#half"/><path d="M30 37C30 53 29 59 12 60Q26 56 25 39Z"/>
+  </g>
+  <g transform="translate(64) scale(-1 1)" fill="url(#iris)">
+    <use href="#half"/><path d="M30 37C30 53 29 59 12 60Q26 56 25 39Z"/>
+  </g>
+  <use href="#veins"/><use href="#veins" transform="translate(64) scale(-1 1)"/>
+</svg>

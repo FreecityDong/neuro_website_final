@@ -11,8 +11,8 @@ function GalleryPage({screen,index,count,rotation,active,onSelect,dragged}){
  const opacity=useTransform(angle,value=>.28+.72*(Math.cos(value)+1)/2);
  const filter=useTransform(angle,value=>`blur(${((1-Math.cos(value))*2.4).toFixed(2)}px)`);
  const zIndex=useTransform(angle,value=>Math.round((Math.cos(value)+1)*50));
- return <motion.button type="button" className="app-depth-page" style={{x,z,rotateY,scale,opacity,filter,zIndex}} aria-label={`View ${screen.label} screenshot`} aria-pressed={active===index} tabIndex={active===index?0:-1} onClick={()=>{if(!dragged.current)onSelect(index)}}>
-  <img src={asset(`/images/${screen.image}`)} alt={`NeuroX ${screen.label.toLowerCase()} interface preview in Chinese`} width="1206" height="2622" loading="lazy" draggable="false"/>
+ return <motion.button type="button" className="app-depth-page" data-entry={screen.entry} style={{x,z,rotateY,scale,opacity,filter,zIndex}} aria-label={`View ${screen.label} screenshot`} aria-pressed={active===index} tabIndex={active===index?0:-1} onClick={()=>{if(!dragged.current)onSelect(index)}}>
+  <img src={asset(`/images/${screen.image}`)} alt={`NeuroX ${screen.label.toLowerCase()} ${screen.entry?"entry on Home":"interface"} in English`} width="1206" height="2622" loading="lazy" draggable="false"/>
  </motion.button>;
 }
 export default function AppDepthGallery({screens,active,onSelect,onInteracting}){

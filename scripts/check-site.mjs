@@ -16,6 +16,11 @@ try{
    console.log(width,route,await page.evaluate(()=>document.documentElement.scrollWidth));
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    if(route==='product'){
+    for(const [i,view] of ['baseline','menu','learning','competition','menu'].entries()){
+     await page.locator('.pc-module-list button').nth(i).click();
+     await page.waitForSelector('.pc-module-preview img[src*="app-en-'+view+'"]');
+     assert.equal(await page.locator('.pc-module-preview .pc-phone').getAttribute('data-entry'),({1:'training',4:'recovery'})[i]??null);
+    }
     const tabs=page.locator('.pc-hardware-tabs button');
     for(const [i,view] of ['prototype','contacts','circuit'].entries()){
      await tabs.nth(i).click();

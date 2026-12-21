@@ -7,11 +7,11 @@ import {Link} from 'react-router-dom';
 import AppDepthGallery from './AppDepthGallery';
 
 const screens=[
- {label:'Baseline',image:'app-baseline.webp',description:'Establish your personal reference before a session.'},
- {label:'State',image:'app-learning.webp',description:'View state changes during your session.'},
- {label:'Training',image:'app-training.webp',description:'Manage focus and recovery practice.'},
- {label:'Recovery',image:'app-recovery.webp',description:'Make time for guided recovery practice.'},
- {label:'Review',image:'app-report.webp',description:'Revisit your trends and session records.'}
+ {label:'Baseline',image:'app-en-baseline.webp',description:'Establish your personal reference before a session.'},
+ {label:'State',image:'app-en-learning.webp',description:'View state changes during your session.'},
+ {label:'Training',image:'app-en-menu.webp',entry:'training',description:'Open Attention training from Home.'},
+ {label:'Recovery',image:'app-en-menu.webp',entry:'recovery',description:'Open Active recovery from Home.'},
+ {label:'Review',image:'app-en-report.webp',description:'Revisit your trends and session records.'}
 ];
 export default function ConnectedProduct(){
  const [active,setActive]=useState(0),[dragging,setDragging]=useState(false),[hovered,setHovered]=useState(false),[focused,setFocused]=useState(false),[visible,setVisible]=useState(false),[hidden,setHidden]=useState(document.hidden);
