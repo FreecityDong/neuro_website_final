@@ -64,11 +64,11 @@ function StudioHero(){
  {demoUrl?<a href={demoUrl} target="_blank" rel="noreferrer"><Play weight="fill"/> Watch demo</a>:<button onClick={()=>{setPreview(true);dialog.current.showModal()}}><Play weight="fill"/> Try demo</button>}</div>
  </div>
  <div className="stage" onKeyDown={e=>{if(e.key==='Escape')setPoint(null)}}>
- <img src={asset('/images/demo-prototype.webp')} alt="Prototype photographed with five gold contacts and its white NeuroX module" fetchPriority="high"/>
+ <img src={asset('/images/hero-round.webp')} alt="Illustration of the circular prototype with five gold contacts and its white NeuroX module" fetchPriority="high"/>
  {features.map(([title],i)=><button key={title} className={'pin pin'+i} aria-label={title} aria-expanded={point===i} onClick={()=>setPoint(point===i?null:i)}>{point===i?<Minus/>:<Plus/>}</button>)}
  {point!==null&&<div className="annotation" key={point} role="status"><strong>{features[point][0]}</strong>{features[point][1]}<button aria-label="Close detail" onClick={()=>setPoint(null)}><X/></button></div>}
  </div></div>
- <div className="studio-foot micro"><a href="#everyday-scenarios"><ArrowDown/> Scroll to explore</a><span>Fig. 01 &nbsp; / &nbsp; Prototype photo</span></div>
+ <div className="studio-foot micro"><a href="#everyday-scenarios"><ArrowDown/> Scroll to explore</a><span>Fig. 01 &nbsp; / &nbsp; Prototype render</span></div>
  <dialog ref={dialog} aria-label="Interactive session preview" onClose={()=>setPreview(false)} onClick={e=>{if(e.target===dialog.current)dialog.current.close()}}>
  <div className="preview"><button aria-label="Close demo" onClick={()=>dialog.current.close()}><X/></button>{preview&&<FlowDemo/>}</div>
  </dialog></section>
