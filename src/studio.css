@@ -76,7 +76,8 @@ body:has(.nav-links.is-open){overflow:hidden}
 .faq :is(h2,summary){color:white}
 .faq p{color:#ccc4dd}
 .home-scenarios{overflow-x:clip}.faq{background:#171421;padding:64px 5%;width:100%;max-width:none}.faq details p{color:#ded9ed}
-.connected-headband>img[src*="demo-contacts"]{border-radius:24px}
+.connected-product{overflow-x:clip}
+.connected-system .connected-headband>img{transform:rotate(-12deg) scale(1.14);filter:drop-shadow(0 24px 16px #29174238)}
 .hardware-shot{margin:0;text-align:center;color:#4b405d}
 .hardware-shot img{width:100%;aspect-ratio:1.65;object-fit:contain;border-radius:24px}
 .hardware-shot img[src*="circuit"]{background:#211d33;padding:5%}
